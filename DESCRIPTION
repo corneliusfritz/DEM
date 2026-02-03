@@ -1,0 +1,16 @@
+Package: DEM
+Type: Package
+Title: Durational Event Models
+Version: 0.0.1
+Date: 2023-04-15
+Authors@R: c(person("Cornelius", "Fritz", role = c("aut", "cre"),
+                    email = "mail@corneliusfritz.com"))
+Description: Modeling of durational events in a counting process framework
+License: GPL-3
+Imports: Rcpp (>= 1.0.8), Rcpp (>= 1.0.0), survival
+LinkingTo: Rcpp, RcppProgress,
+           RcppArmadillo
+Depends: RcppProgress, data.table
+LazyData: TRUE
+Encoding: UTF-8
+RoxygenNote: 7.3.3

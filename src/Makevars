@@ -1,0 +1,5 @@
+CFLAGS += -fsanitize=address -fno-omit-frame-pointer -g
+CXXFLAGS += -fsanitize=address -fno-omit-frame-pointer -g
+LDFLAGS += -fsanitize=address
+PKG_LIBS     += $(LAPACK_LIBS) $(BLAS_LIBS) $(FLIBS)
+PKG_CPPFLAGS += -DARMA_DONT_USE_BLAS -DARMA_DONT_USE_NEWARP -DARMA_DONT_USE_ARPACK
